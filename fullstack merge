@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Git Merge Commands</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+        h2 {
+            color: #333;
+        }
+        pre {
+            background: #222;
+            color: #0f0;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Git Merge Commands</h2>
+
+    <pre>
+# Merge a branch into the current branch
+git merge branch-name
+
+# Switch and merge
+git checkout main
+git merge feature-branch
+
+# Abort a merge
+git merge --abort
+
+# Continue after fixing conflicts
+git add .
+git commit
+
+# Fast-forward merge
+git merge --ff-only branch-name
+
+# No fast-forward merge
+git merge --no-ff branch-name
+    </pre>
+
+</body>
+</html>
